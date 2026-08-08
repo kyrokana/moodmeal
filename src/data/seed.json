@@ -1,0 +1,325 @@
+{
+  "moods": [
+    { "id": "happy", "name": "Happy", "shortDescription": "Bright, fun food worth celebrating a good day with." },
+    { "id": "sad", "name": "Sad", "shortDescription": "Warm, gentle dishes that feel like a hug in a bowl." },
+    { "id": "stressed", "name": "Stressed", "shortDescription": "Fast, low-effort meals with barely any cleanup." },
+    { "id": "tired", "name": "Tired", "shortDescription": "Minimal steps, minimal ingredients, maximum comfort." },
+    { "id": "celebratory", "name": "Celebratory", "shortDescription": "Special-occasion dishes worth sharing with people you love." },
+    { "id": "comfort", "name": "Comfort", "shortDescription": "Slow-simmered, familiar food that feels like home." }
+  ],
+  "recipes": [
+    {
+      "id": "fluffy-pancakes",
+      "title": "Fluffy Pancakes",
+      "moodIds": ["happy"],
+      "shortDescription": "Soft, golden pancakes with crisp edges — a classic mood-lifter.",
+      "cookTimeMinutes": 20,
+      "servings": 3,
+      "ingredients": [
+        { "name": "all-purpose flour", "amount": 1.5, "unit": "cup" },
+        { "name": "sugar", "amount": 2, "unit": "tbsp" },
+        { "name": "baking powder", "amount": 1, "unit": "tbsp" },
+        { "name": "salt", "amount": 0.5, "unit": "tsp" },
+        { "name": "milk", "amount": 1.25, "unit": "cup" },
+        { "name": "large eggs", "amount": 1 },
+        { "name": "butter, melted", "amount": 3, "unit": "tbsp" },
+        { "name": "vanilla extract", "amount": 1, "unit": "tsp" }
+      ],
+      "steps": [
+        "Whisk the flour, sugar, baking powder, and salt together in a large bowl.",
+        "In a separate bowl, beat the egg, then mix in the milk, melted butter, and vanilla.",
+        "Pour the wet mix into the dry ingredients and stir just until combined — a few lumps are fine, don't overmix.",
+        "Let the batter rest for 5 minutes while you heat a lightly greased nonstick pan over medium heat.",
+        "Pour about 1/3 cup batter per pancake. Cook until bubbles form on the surface and the edges look set, about 2–3 minutes.",
+        "Flip and cook another 1–2 minutes until golden. Serve warm with syrup or your favorite toppings."
+      ],
+      "youtubeVideoId": "9zCVCL4V8JQ"
+    },
+    {
+      "id": "chocolate-chip-cookies",
+      "title": "Classic Chocolate Chip Cookies",
+      "moodIds": ["happy"],
+      "shortDescription": "Crisp edges, chewy centers, loaded with chocolate.",
+      "cookTimeMinutes": 30,
+      "servings": 4,
+      "ingredients": [
+        { "name": "all-purpose flour", "amount": 2.25, "unit": "cup" },
+        { "name": "baking soda", "amount": 1, "unit": "tsp" },
+        { "name": "salt", "amount": 0.5, "unit": "tsp" },
+        { "name": "unsalted butter, softened", "amount": 1, "unit": "cup" },
+        { "name": "brown sugar", "amount": 0.75, "unit": "cup" },
+        { "name": "white sugar", "amount": 0.5, "unit": "cup" },
+        { "name": "large eggs", "amount": 2 },
+        { "name": "vanilla extract", "amount": 1, "unit": "tsp" },
+        { "name": "chocolate chips", "amount": 2, "unit": "cup" }
+      ],
+      "steps": [
+        "Preheat the oven to 190°C (375°F) and line two baking sheets with parchment.",
+        "Whisk together the flour, baking soda, and salt in a bowl; set aside.",
+        "Cream the butter with both sugars until light and fluffy, about 2 minutes.",
+        "Beat in the eggs one at a time, then mix in the vanilla.",
+        "Gradually add the dry ingredients, mixing until just combined, then fold in the chocolate chips.",
+        "Scoop rounded tablespoons of dough onto the sheets, spaced 2 inches apart.",
+        "Bake for 9–11 minutes until the edges are golden but the centers still look slightly soft. Cool on the tray for a few minutes before serving."
+      ],
+      "youtubeVideoId": "47hLJCK286U"
+    },
+    {
+      "id": "chicken-tinola",
+      "title": "Chicken Tinola",
+      "moodIds": ["sad", "comfort"],
+      "shortDescription": "A gentle Filipino ginger-chicken soup that feels like a warm hug.",
+      "cookTimeMinutes": 40,
+      "servings": 4,
+      "ingredients": [
+        { "name": "chicken, cut into pieces", "amount": 1, "unit": "kg" },
+        { "name": "garlic, chopped", "amount": 5, "unit": "cup" },
+        { "name": "ginger, sliced", "amount": 2, "unit": "tbsp" },
+        { "name": "onion, chopped", "amount": 1 },
+        { "name": "fish sauce", "amount": 3, "unit": "tbsp" },
+        { "name": "water", "amount": 6, "unit": "cup" },
+        { "name": "green papaya or chayote, sliced", "amount": 1 },
+        { "name": "malunggay or spinach leaves", "amount": 2, "unit": "cup" }
+      ],
+      "steps": [
+        "In a pot, sauté the garlic, ginger, and onion in a little oil until fragrant.",
+        "Add the chicken pieces and cook until lightly browned on the outside.",
+        "Pour in the fish sauce and stir for a minute, then add the water and bring to a boil.",
+        "Lower the heat and simmer for 20–25 minutes until the chicken is tender.",
+        "Add the papaya or chayote and cook for another 5–7 minutes until soft.",
+        "Stir in the malunggay or spinach leaves and simmer just until wilted. Season with salt and pepper, then serve hot with rice."
+      ],
+      "youtubeVideoId": "yIqRiAUgxiM"
+    },
+    {
+      "id": "stovetop-mac-and-cheese",
+      "title": "Creamy Stovetop Mac and Cheese",
+      "moodIds": ["sad"],
+      "shortDescription": "Rich, cheesy, and ready in under 20 minutes — pure comfort.",
+      "cookTimeMinutes": 20,
+      "servings": 4,
+      "ingredients": [
+        { "name": "elbow macaroni", "amount": 2, "unit": "cup" },
+        { "name": "butter", "amount": 3, "unit": "tbsp" },
+        { "name": "all-purpose flour", "amount": 2, "unit": "tbsp" },
+        { "name": "milk", "amount": 2, "unit": "cup" },
+        { "name": "sharp cheddar, shredded", "amount": 2, "unit": "cup" },
+        { "name": "salt and pepper", "amount": 1, "unit": "pinch" }
+      ],
+      "steps": [
+        "Cook the macaroni in salted boiling water until al dente. Drain and set aside.",
+        "In the same pot, melt the butter over medium heat, then whisk in the flour and cook for 1 minute to form a roux.",
+        "Slowly whisk in the milk, stirring constantly until the mixture thickens and starts to bubble, about 3–4 minutes.",
+        "Reduce the heat to low and stir in the cheddar until fully melted and smooth.",
+        "Add the drained macaroni back into the pot and toss to coat in the cheese sauce.",
+        "Season with salt and pepper to taste and serve immediately while warm."
+      ],
+      "youtubeVideoId": "LEcflVF2Qr8"
+    },
+    {
+      "id": "aglio-e-olio",
+      "title": "Spaghetti Aglio e Olio",
+      "moodIds": ["stressed"],
+      "shortDescription": "Five pantry ingredients, fifteen minutes, zero stress.",
+      "cookTimeMinutes": 15,
+      "servings": 2,
+      "ingredients": [
+        { "name": "spaghetti", "amount": 200, "unit": "g" },
+        { "name": "olive oil", "amount": 4, "unit": "tbsp" },
+        { "name": "garlic, thinly sliced", "amount": 6, "unit": "cup" },
+        { "name": "red pepper flakes", "amount": 0.5, "unit": "tsp" },
+        { "name": "fresh parsley, chopped", "amount": 0.25, "unit": "cup" },
+        { "name": "salt", "amount": 1, "unit": "tsp" }
+      ],
+      "steps": [
+        "Cook the spaghetti in salted boiling water until just shy of al dente. Reserve half a cup of pasta water before draining.",
+        "While the pasta cooks, warm the olive oil in a large pan over low heat and add the sliced garlic.",
+        "Cook gently, stirring often, until the garlic turns light golden — don't let it burn.",
+        "Add the red pepper flakes and cook for another 30 seconds.",
+        "Toss the drained pasta into the pan along with a splash of the reserved pasta water, tossing until glossy and coated.",
+        "Stir in the parsley, season with salt, and serve immediately."
+      ],
+      "youtubeVideoId": "j1iq2hElcSc"
+    },
+    {
+      "id": "garlic-fried-rice",
+      "title": "Garlic Fried Rice",
+      "moodIds": ["stressed"],
+      "shortDescription": "One pan, one bowl of leftover rice, five minutes to a full meal.",
+      "cookTimeMinutes": 10,
+      "servings": 2,
+      "ingredients": [
+        { "name": "day-old cooked rice", "amount": 3, "unit": "cup" },
+        { "name": "garlic, minced", "amount": 8, "unit": "cup" },
+        { "name": "cooking oil", "amount": 3, "unit": "tbsp" },
+        { "name": "salt", "amount": 1, "unit": "tsp" },
+        { "name": "green onions, chopped", "amount": 2, "unit": "tbsp" }
+      ],
+      "steps": [
+        "Heat the oil in a large pan or wok over medium-high heat.",
+        "Add the minced garlic and fry, stirring constantly, until golden and crisp. Scoop out about half for garnish, leaving the rest in the pan.",
+        "Add the rice, breaking up any clumps with a spatula.",
+        "Stir-fry for 3–4 minutes until the rice is heated through and slightly crisp in spots.",
+        "Season with salt to taste, then top with the reserved crispy garlic and green onions before serving."
+      ],
+      "youtubeVideoId": "ggzbyQgiXl4"
+    },
+    {
+      "id": "garlic-butter-noodles",
+      "title": "10-Minute Garlic Butter Noodles",
+      "moodIds": ["tired"],
+      "shortDescription": "Almost no effort, almost no dishes, still deeply satisfying.",
+      "cookTimeMinutes": 10,
+      "servings": 2,
+      "ingredients": [
+        { "name": "noodles of choice (spaghetti or egg noodles)", "amount": 200, "unit": "g" },
+        { "name": "butter", "amount": 3, "unit": "tbsp" },
+        { "name": "garlic, minced", "amount": 4, "unit": "cup" },
+        { "name": "soy sauce", "amount": 1, "unit": "tbsp" },
+        { "name": "parmesan cheese, grated", "amount": 0.25, "unit": "cup" },
+        { "name": "black pepper", "amount": 1, "unit": "pinch" }
+      ],
+      "steps": [
+        "Boil the noodles according to the package instructions. Reserve a splash of the cooking water, then drain.",
+        "In the same pot, melt the butter over medium-low heat and add the garlic. Cook for 1–2 minutes until fragrant.",
+        "Stir in the soy sauce, then add the drained noodles back into the pot.",
+        "Toss everything together, adding a splash of pasta water if it looks dry.",
+        "Stir in the parmesan and black pepper, tossing until melted and coated. Serve right away."
+      ],
+      "youtubeVideoId": "KLdZ8FyZ8Ho"
+    },
+    {
+      "id": "egg-ramen",
+      "title": "Instant Ramen with Egg",
+      "moodIds": ["tired"],
+      "shortDescription": "Turns a pantry packet into an actual meal in 10 minutes.",
+      "cookTimeMinutes": 10,
+      "servings": 1,
+      "ingredients": [
+        { "name": "instant ramen noodles with seasoning packet", "amount": 1, "unit": "pinch" },
+        { "name": "water", "amount": 2, "unit": "cup" },
+        { "name": "egg", "amount": 1 },
+        { "name": "green onion, chopped", "amount": 1, "unit": "tbsp" },
+        { "name": "butter (optional)", "amount": 1, "unit": "tbsp" }
+      ],
+      "steps": [
+        "Bring the water to a boil in a small pot.",
+        "Add the noodles and cook for about 2 minutes until they start to separate.",
+        "Crack the egg gently into the pot and let it poach in the broth without stirring, about 1–2 minutes.",
+        "Stir in the seasoning packet and butter, if using.",
+        "Pour into a bowl, top with green onion, and serve hot."
+      ],
+      "youtubeVideoId": "WzYPAQ4ooF8"
+    },
+    {
+      "id": "filipino-spaghetti",
+      "title": "Filipino-Style Sweet Spaghetti",
+      "moodIds": ["celebratory"],
+      "shortDescription": "Sweet, cheesy, and loaded with hotdogs — a party table staple.",
+      "cookTimeMinutes": 45,
+      "servings": 6,
+      "ingredients": [
+        { "name": "spaghetti noodles", "amount": 400, "unit": "g" },
+        { "name": "ground pork", "amount": 250, "unit": "g" },
+        { "name": "hotdogs, sliced", "amount": 8 },
+        { "name": "onion, minced", "amount": 1 },
+        { "name": "garlic, minced", "amount": 4, "unit": "cup" },
+        { "name": "Filipino-style spaghetti sauce (sweet tomato sauce)", "amount": 2, "unit": "cup" },
+        { "name": "banana ketchup", "amount": 0.5, "unit": "cup" },
+        { "name": "cheese, shredded", "amount": 1, "unit": "cup" }
+      ],
+      "steps": [
+        "Cook the spaghetti noodles according to package instructions, drain, and set aside.",
+        "In a large pan, sauté the onion and garlic in oil until fragrant.",
+        "Add the ground pork and cook until browned.",
+        "Stir in the sliced hotdogs and cook for 2–3 minutes.",
+        "Pour in the spaghetti sauce and banana ketchup, then simmer for 15–20 minutes, stirring occasionally.",
+        "Toss the noodles with the sauce, or plate the noodles and ladle the sauce on top.",
+        "Top generously with shredded cheese before serving."
+      ],
+      "youtubeVideoId": "M6dH2bcXK94"
+    },
+    {
+      "id": "chicken-adobo",
+      "title": "Classic Chicken Adobo",
+      "moodIds": ["celebratory", "comfort"],
+      "shortDescription": "The Philippines' most iconic dish — savory, tangy, and always a hit.",
+      "cookTimeMinutes": 50,
+      "servings": 4,
+      "ingredients": [
+        { "name": "chicken thighs and drumsticks", "amount": 1, "unit": "kg" },
+        { "name": "soy sauce", "amount": 0.5, "unit": "cup" },
+        { "name": "vinegar", "amount": 0.33, "unit": "cup" },
+        { "name": "garlic, crushed", "amount": 8, "unit": "cup" },
+        { "name": "bay leaves", "amount": 2 },
+        { "name": "whole black peppercorns", "amount": 1, "unit": "tsp" },
+        { "name": "brown sugar", "amount": 1, "unit": "tbsp" },
+        { "name": "water", "amount": 0.5, "unit": "cup" }
+      ],
+      "steps": [
+        "Marinate the chicken in soy sauce and crushed garlic for at least 30 minutes.",
+        "Remove the chicken from the marinade (reserve the liquid) and sear it in a hot pan until browned on both sides.",
+        "Add the reserved marinade, vinegar, bay leaves, peppercorns, brown sugar, and water to the pan.",
+        "Bring to a boil without stirring the vinegar in too early, then reduce to a simmer.",
+        "Cover and cook for 25–30 minutes until the chicken is tender, stirring occasionally.",
+        "Uncover and simmer a few more minutes to let the sauce thicken slightly before serving with rice."
+      ],
+      "youtubeVideoId": "uHZpVjsTFyo"
+    },
+    {
+      "id": "pork-sinigang",
+      "title": "Pork Sinigang",
+      "moodIds": ["comfort"],
+      "shortDescription": "A sour, savory Filipino soup that feels like being taken care of.",
+      "cookTimeMinutes": 60,
+      "servings": 4,
+      "ingredients": [
+        { "name": "pork belly, cubed", "amount": 500, "unit": "g" },
+        { "name": "water", "amount": 6, "unit": "cup" },
+        { "name": "tomatoes, quartered", "amount": 2 },
+        { "name": "onion, quartered", "amount": 1 },
+        { "name": "tamarind soup base or fresh tamarind", "amount": 1, "unit": "pinch" },
+        { "name": "radish, sliced", "amount": 1 },
+        { "name": "string beans", "amount": 1, "unit": "cup" },
+        { "name": "spinach or kangkong leaves", "amount": 2, "unit": "cup" },
+        { "name": "fish sauce", "amount": 2, "unit": "tbsp" }
+      ],
+      "steps": [
+        "In a pot, boil the pork with the water, tomatoes, and onion until the pork is tender, about 30–40 minutes, skimming off any foam.",
+        "Stir in the tamarind soup base (or strained tamarind juice) to give the broth its signature sour flavor.",
+        "Add the radish and simmer for 5 minutes until slightly softened.",
+        "Add the string beans and cook for another 3–4 minutes.",
+        "Stir in the spinach or kangkong and simmer just until wilted.",
+        "Season with fish sauce to taste and serve hot with steamed rice."
+      ],
+      "youtubeVideoId": "GCo4fg_SiR4"
+    },
+    {
+      "id": "lugaw-arroz-caldo",
+      "title": "Lugaw (Chicken Rice Porridge)",
+      "moodIds": ["comfort"],
+      "shortDescription": "Warm, soft rice porridge that's soothing on any rough day.",
+      "cookTimeMinutes": 45,
+      "servings": 4,
+      "ingredients": [
+        { "name": "chicken thighs, bone-in", "amount": 500, "unit": "g" },
+        { "name": "rice, rinsed", "amount": 1, "unit": "cup" },
+        { "name": "ginger, julienned", "amount": 2, "unit": "tbsp" },
+        { "name": "garlic, minced", "amount": 5, "unit": "cup" },
+        { "name": "onion, chopped", "amount": 1 },
+        { "name": "fish sauce", "amount": 2, "unit": "tbsp" },
+        { "name": "water or chicken stock", "amount": 6, "unit": "cup" },
+        { "name": "toasted garlic, boiled egg, green onion (toppings)", "amount": 1, "unit": "pinch" }
+      ],
+      "steps": [
+        "In a pot, sauté the onion, garlic, and ginger in oil until fragrant.",
+        "Add the chicken and cook until lightly browned.",
+        "Stir in the fish sauce, then add the rinsed rice and stir for a minute to coat it in the aromatics.",
+        "Pour in the water or stock and bring to a boil, skimming off any foam.",
+        "Lower the heat and simmer, stirring occasionally, for 25–30 minutes until the rice breaks down into a thick porridge.",
+        "Adjust the consistency with more water if needed, season with salt or extra fish sauce, and serve topped with toasted garlic, boiled egg, and green onion."
+      ],
+      "youtubeVideoId": "SQzrvTOq5B0"
+    }
+  ]
+}
